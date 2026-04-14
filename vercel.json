@@ -1,0 +1,6 @@
+{
+  "framework": "sveltekit",
+  "buildCommand": "pnpm --filter web build",
+  "outputDirectory": "apps/web/.svelte-kit",
+  "installCommand": "pnpm install --no-frozen-lockfile"
+}

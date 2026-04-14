@@ -1,0 +1,1 @@
+import{a as o,f as t}from"../chunks/ZhdzLQC2.js";import"../chunks/zra7KSnt.js";import{n as r}from"../chunks/DupJv-n1.js";var n=t("<h1>Sanity Studio — Phase 2 placeholder</h1> <p>The Sanity Studio will be embedded here in Phase 2.</p>",1);function h(e){var a=n();r(2),o(e,a)}export{h as component};

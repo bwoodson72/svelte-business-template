@@ -1,0 +1,75 @@
+{
+	"version": 3,
+	"routes": [
+		{
+			"src": "/_app/immutable/.+",
+			"headers": {
+				"cache-control": "public, immutable, max-age=31536000"
+			}
+		},
+		{
+			"handle": "filesystem"
+		},
+		{
+			"src": "^/?(?:/__data.json)?$",
+			"dest": "/(app)"
+		},
+		{
+			"src": "^/about/?(?:/__data.json)?$",
+			"dest": "/(app)/about"
+		},
+		{
+			"src": "^/blog/?(?:/__data.json)?$",
+			"dest": "/(app)/blog"
+		},
+		{
+			"src": "^/blog/([^/]+?)/?(?:/__data.json)?$",
+			"dest": "/(app)/blog/[slug]"
+		},
+		{
+			"src": "^/contact/?(?:/__data.json)?$",
+			"dest": "/(app)/contact"
+		},
+		{
+			"src": "^/faq/?(?:/__data.json)?$",
+			"dest": "/(app)/faq"
+		},
+		{
+			"src": "^/privacy/?(?:/__data.json)?$",
+			"dest": "/(app)/privacy"
+		},
+		{
+			"src": "^/service-areas/?(?:/__data.json)?$",
+			"dest": "/(app)/service-areas"
+		},
+		{
+			"src": "^/service-areas/([^/]+?)/?(?:/__data.json)?$",
+			"dest": "/(app)/service-areas/[slug]"
+		},
+		{
+			"src": "^/services/?(?:/__data.json)?$",
+			"dest": "/(app)/services"
+		},
+		{
+			"src": "^/services/([^/]+?)/?(?:/__data.json)?$",
+			"dest": "/(app)/services/[slug]"
+		},
+		{
+			"src": "^/studio/?(?:/__data.json)?$",
+			"dest": "/studio"
+		},
+		{
+			"src": "^/terms/?(?:/__data.json)?$",
+			"dest": "/(app)/terms"
+		},
+		{
+			"src": "^/thank-you/?(?:/__data.json)?$",
+			"dest": "/(app)/thank-you"
+		},
+		{
+			"src": "/.*",
+			"dest": "/![-]/catchall"
+		}
+	],
+	"overrides": {}
+}

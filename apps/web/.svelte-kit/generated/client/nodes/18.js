@@ -1,0 +1,1 @@
+export { default as component } from "../../../../src/routes/deposit/success/+page.svelte";

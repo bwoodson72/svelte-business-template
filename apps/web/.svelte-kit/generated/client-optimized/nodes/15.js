@@ -1,0 +1,1 @@
+export { default as component } from "../../../../src/routes/(app)/thank-you/+page.svelte";

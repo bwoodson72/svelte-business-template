@@ -1,0 +1,5 @@
+.svelte-kit/
+dist/
+build/
+.vercel/
+node_modules/

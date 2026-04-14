@@ -1,0 +1,1 @@
+export { default as component } from "../../../../../../node_modules/.pnpm/@sveltejs+kit@2.57.1_@sveltejs+vite-plugin-svelte@5.1.1_svelte@5.55.3_@typescript-eslin_a613fa813b9a27f2d6dda3d026a67d44/node_modules/@sveltejs/kit/src/runtime/components/svelte-5/error.svelte";
